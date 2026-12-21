@@ -1,125 +1,93 @@
 # ✦ MOBILE DEVELOPMENT PORTFOLIO
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/React_Native-Mobile_Development-61DAFB?style=for-the-badge&logo=react&logoColor=white](https://img.shields.io/badge/React_Native-Mobile_Development-61DAFB?style=for-the-badge\&logo=react\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Expo-Development-000020?style=for-the-badge&logo=expo&logoColor=white](https://img.shields.io/badge/Expo-Development-000020?style=for-the-badge\&logo=expo\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/TypeScript-Projects-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-Projects-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" /> \</p>
+\<p align="center">   \<img src="[https://img.shields.io/badge/REACT_NATIVE-Mobile_Development-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/REACT_NATIVE-Mobile_Development-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/EXPO-Framework-000020?style=for-the-badge&logo=expo](https://img.shields.io/badge/EXPO-Framework-000020?style=for-the-badge\&logo=expo)" />   \<img src="[https://img.shields.io/badge/TYPESCRIPT-Development-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TYPESCRIPT-Development-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" /> \</p>
 
-\<p align="center">   \<strong>Building mobile experiences, one project at a time.\</strong>   \<br/>   A collection of mobile applications, experiments and practical development projects. \</p>
-
-\<p align="center">   \<a href="#projects">Explore projects\</a> ·   \<a href="#technology">Technology\</a> ·   \<a href="[https://github.com/evdk25-wq](https://github.com/evdk25-wq)">GitHub profile\</a> \</p>
+\<p align="center">   \<strong>Building meaningful mobile experiences.\</strong>   \<br/>   Three projects. Different challenges. One passion for development. \</p>
 
 ---
 
-## 01 / PROJECTS
-
-Three independent projects exploring different aspects of mobile development, from consumer applications to business-oriented software.
+## ◈ SELECTED WORKS
 
 ### 01. SNEAKTURE
 
-**The sneaker marketplace.**
+**Sneaker culture meets mobile technology.**
 
-A dark editorial marketplace concept designed for sneaker enthusiasts, collectors and resellers.
+A mobile marketplace concept dedicated to sneaker enthusiasts, collectors and resellers.
 
-Sneakture explores the intersection of e-commerce, product discovery and collector experiences through a polished mobile interface.
+- Sneaker discovery and marketplace experience.
+- Product search and filtering.
+- Authentication and user management.
+- Buyer and seller interactions.
 
-**Highlights**
+`React Native` `Expo` `TypeScript` `Supabase`
 
-- Sneaker marketplace and product discovery.
-- Advanced search and multi-criteria filtering.
-- Authentication and Google OAuth.
-- Real-time buyer and seller messaging.
-- Wishlist and collector portfolio.
-- Authenticity-focused listing workflow.
-
-**Technology**
-
-`React Native` `Expo SDK 58` `TypeScript` `Supabase` `React Navigation` `Reanimated`
-
-[↗ Explore repository](https://github.com/evdk25-wq/Sneakture)
+[VIEW PROJECT →](https://github.com/evdk25-wq/Sneakture)
 
 ---
 
 ### 02. NOGASPI
 
-**Less waste. More creativity.**
+**Make every ingredient count.**
 
-A mobile application designed to tackle everyday food waste by suggesting recipes based on ingredients already available at home.
+A mobile application designed to reduce food waste by helping users find recipe ideas using ingredients they already have.
 
-The goal is simple: make better use of existing food through an accessible and intuitive mobile experience.
+- Ingredient management.
+- Recipe discovery.
+- Food waste reduction.
+- Accessible mobile experience.
 
-**Highlights**
+`React Native` `Expo` `TypeScript`
 
-- Ingredient selection and management.
-- Recipe suggestions based on available ingredients.
-- Favourite recipes.
-- Recipe history.
-- User profile and preferences.
-
-**Technology**
-
-`React Native` `Expo` `TypeScript` `StyleSheet` `Lottie`
-
-[↗ Explore repository](https://github.com/evdk25-wq/NoGaspi)
+[VIEW PROJECT →](https://github.com/evdk25-wq/NoGaspi)
 
 ---
 
 ### 03. PROJECT C
 
-**Enterprise SaaS, redesigned for mobile.**
+**Business workflows, brought to mobile.**
 
-A mobile adaptation of an existing web-based SaaS platform, bringing business workflows and operational management to React Native.
+A mobile application extending a SaaS platform, with a focus on structured architecture, authentication and operational workflows.
 
-A project focused on maintainability, authentication, modular architecture and API integration.
+- Keycloak authentication.
+- OAuth2 PKCE.
+- Clean Architecture.
+- SOLID principles.
+- Ticket and action management.
 
-**Highlights**
+`React Native` `Expo` `TypeScript` `Keycloak`
 
-- Keycloak authentication with OAuth2 PKCE.
-- Clean Architecture and SOLID principles.
-- Ticket management and tracking.
-- Action management and workflows.
-- Root Cause Analysis (RCA).
-- Search, filters and modular navigation.
-- Secure session and token management.
-
-**Technology**
-
-`React Native` `Expo SDK 54` `TypeScript` `Keycloak` `OAuth2 PKCE` `Clean Architecture`
-
-[↗ Explore repository](https://github.com/evdk25-wq/ProjectC)
+[VIEW PROJECT →](https://github.com/evdk25-wq/ProjectC)
 
 ---
 
-## 02 / TECHNOLOGY
+## ◈ TECHNOLOGY STACK
 
-Technologies explored across these projects.
-
-| Category       | Technologies                   |
-| :------------- | :----------------------------- |
-| Mobile         | React Native, Expo             |
-| Languages      | TypeScript, JavaScript         |
-| Backend & Data | Supabase, REST APIs            |
-| Authentication | Keycloak, OAuth2, Google OAuth |
-| Architecture   | Clean Architecture, SOLID      |
-| Navigation     | React Navigation               |
-| UI & Motion    | Reanimated, Lottie, StyleSheet |
-| Development    | Git, GitHub, VS Code           |
+| Area               | Technologies              |
+| :----------------- | :------------------------ |
+| Mobile development | React Native, Expo        |
+| Programming        | JavaScript, TypeScript    |
+| Authentication     | Keycloak, OAuth2          |
+| Backend & data     | Supabase, REST APIs       |
+| Architecture       | Clean Architecture, SOLID |
+| UI & animations    | React Native, Reanimated  |
 
 ---
 
-## 03 / DEVELOPMENT APPROACH
+## ◈ DEVELOPMENT PHILOSOPHY
 
-My approach to mobile application development focuses on:
+I believe in building applications that solve practical problems while maintaining a strong focus on:
 
-- **Maintainability** - Writing structured and reusable code.
-- **Architecture** - Separating responsibilities and keeping business logic independent.
-- **User Experience** - Building interfaces that are intuitive and consistent.
-- **Practicality** - Developing applications around real-world problems.
-- **Continuous Learning** - Exploring new technologies and improving development practices.
+- Clean and maintainable code.
+- Modular and scalable architecture.
+- Consistent user experiences.
+- Continuous technical improvement.
 
 ---
 
 \<p align="center">
-&#x20; \<strong>Designed & developed by evdk25-wq\</strong>
+&#x20; \<strong>EVKD25-WQ\</strong>
 &#x20; \<br/>
-&#x20; \<a href="[https://github.com/evdk25-wq](https://github.com/evdk25-wq)">GitHub\</a>
+&#x20; Mobile Application Development
 &#x20; \<br/>\<br/>
-&#x20; \<sub>© 2026 · Mobile Development Portfolio\</sub>
+&#x20; \<a href="[https://github.com/evdk25-wq](https://github.com/evdk25-wq)">GITHUB PROFILE ↗\</a>
 \</p>
