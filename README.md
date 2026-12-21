@@ -1,93 +1,204 @@
-# ✦ MOBILE DEVELOPMENT PORTFOLIO
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/REACT_NATIVE-Mobile_Development-61DAFB?style=for-the-badge&logo=react&logoColor=black](https://img.shields.io/badge/REACT_NATIVE-Mobile_Development-61DAFB?style=for-the-badge\&logo=react\&logoColor=black)" />   \<img src="[https://img.shields.io/badge/EXPO-Framework-000020?style=for-the-badge&logo=expo](https://img.shields.io/badge/EXPO-Framework-000020?style=for-the-badge\&logo=expo)" />   \<img src="[https://img.shields.io/badge/TYPESCRIPT-Development-3178C6?style=for-the-badge&logo=typescript&logoColor=white](https://img.shields.io/badge/TYPESCRIPT-Development-3178C6?style=for-the-badge\&logo=typescript\&logoColor=white)" /> \</p>
+# DEVELOPMENT PORTFOLIO
 
-\<p align="center">   \<strong>Building meaningful mobile experiences.\</strong>   \<br/>   Three projects. Different challenges. One passion for development. \</p>
+![React](https://img.shields.io/badge/React-Frontend-61DAFB?style=for-the-badge&logo=react)
+![React Native](https://img.shields.io/badge/React_Native-Mobile-61DAFB?style=for-the-badge&logo=react)
+![TypeScript](https://img.shields.io/badge/TypeScript-Language-3178C6?style=for-the-badge&logo=typescript)
+![Expo](https://img.shields.io/badge/Expo-Framework-000020?style=for-the-badge&logo=expo)
+
+**Building applications with clean architecture and meaningful user experiences.**
+
+A collection of web and mobile applications developed with React, React Native, TypeScript and modern development tools.
 
 ---
 
-## ◈ SELECTED WORKS
+# 01. FEATURED PROJECT
 
-### 01. SNEAKTURE
+## Agent_IA
+
+**AI-powered B2B Prospecting & Business Intelligence Platform**
+
+![Status](https://img.shields.io/badge/Status-In_Development-DAA520?style=flat-square)
+![Tests](https://img.shields.io/badge/Unit_Tests-32-success?style=flat-square)
+![Database](https://img.shields.io/badge/SQL_Migrations-11-blue?style=flat-square)
+
+A business intelligence and prospecting platform designed to centralize healthcare organizations, identify operational challenges, qualify business opportunities and support B2B prospecting activities.
+
+### Core Features
+
+- **Business Dashboard:** KPI overview and chronological activity tracking.
+- **Prospect Management:** Organization profiles, commercial tracking, internal notes and identified opportunities.
+- **Decision-Maker Directory:** Contact management, LinkedIn profiles and email verification indicators.
+- **AI-Assisted Email Generation:** Personalized B2B email drafts with configurable communication styles and human validation.
+- **Real-Time Team Chat:** Collaborative messaging powered by Supabase Realtime.
+- **Data Export:** Secure CSV exports with spreadsheet formula injection protection.
+- **Multi-Country Support:** Switzerland, France and Luxembourg.
+
+### Technical Architecture
+
+Built around Clean Architecture principles with clearly separated responsibilities.
+
+**Frontend**
+- React
+- TypeScript
+- Vite
+- Mantine UI v7
+- Supabase Auth
+
+**Backend**
+- TypeScript
+- Express
+- Cloudflare Workers
+- Zod
+- REST API
+
+**Infrastructure & Security**
+- Supabase PostgreSQL
+- JWT authentication
+- Row Level Security (RLS)
+- Supabase Realtime
+- OpenRouter
+- Serper
+- LinkedIn integration
+
+**Software Engineering**
+- Domain-driven separation
+- Application use cases and ports
+- Repository interfaces
+- Dependency injection and composition roots
+- Unit testing with Node.js test runner
+
+### Project Structure
+
+```text
+Agent_IA/
+├── frontend/
+│   └── src/
+│       ├── domain/
+│       ├── application/
+│       ├── infrastructure/
+│       ├── container/
+│       └── presentation/
+├── backend/
+│   ├── src/
+│   │   ├── domain/
+│   │   ├── application/
+│   │   ├── infrastructure/
+│   │   ├── presentation/
+│   │   ├── container/
+│   │   └── worker.ts
+│   └── tests/
+└── supabase/
+    └── migrations/
+```
+
+[EXPLORE AGENT_IA](https://github.com/CareOps1/Agent_IA)
+
+---
+
+# 02. WEB DEVELOPMENT
+
+## Lemon-tree
+
+A web development project built with React.
+
+[VIEW SOURCE CODE](https://github.com/evdk25-wq/Lemon-tree)
+
+## Aidonoo
+
+A web application prototype focused on structured frontend development and reusable components.
+
+**Technology**
+- React 19
+- TypeScript
+- Vite
+- Mantine UI
+- Clean Architecture
+
+[VIEW SOURCE CODE](https://github.com/evdk25-wq/Aidonoo)
+
+---
+
+# 03. MOBILE DEVELOPMENT
+
+## Sneakture
 
 **Sneaker culture meets mobile technology.**
 
 A mobile marketplace concept dedicated to sneaker enthusiasts, collectors and resellers.
 
-- Sneaker discovery and marketplace experience.
-- Product search and filtering.
-- Authentication and user management.
-- Buyer and seller interactions.
+- Product discovery and marketplace experience
+- Search and filtering
+- Authentication and user management
+- Buyer and seller interactions
 
-`React Native` `Expo` `TypeScript` `Supabase`
+**Technology:** React Native, Expo, TypeScript, Supabase.
 
-[VIEW PROJECT →](https://github.com/evdk25-wq/Sneakture)
+[VIEW SOURCE CODE](https://github.com/evdk25-wq/Sneakture)
 
----
-
-### 02. NOGASPI
+## NoGaspi
 
 **Make every ingredient count.**
 
-A mobile application designed to reduce food waste by helping users find recipe ideas using ingredients they already have.
+A mobile application designed to reduce food waste by suggesting recipes based on ingredients available at home.
 
-- Ingredient management.
-- Recipe discovery.
-- Food waste reduction.
-- Accessible mobile experience.
+- Ingredient management
+- Recipe discovery
+- Food waste reduction
 
-`React Native` `Expo` `TypeScript`
+**Technology:** React Native, Expo, TypeScript.
 
-[VIEW PROJECT →](https://github.com/evdk25-wq/NoGaspi)
+[VIEW SOURCE CODE](https://github.com/evdk25-wq/NoGaspi)
 
----
+## ProjectC
 
-### 03. PROJECT C
+**Enterprise workflows, brought to mobile.**
 
-**Business workflows, brought to mobile.**
+A mobile application extending a SaaS platform, with a focus on authentication, architecture and operational workflows.
 
-A mobile application extending a SaaS platform, with a focus on structured architecture, authentication and operational workflows.
+- Keycloak authentication
+- OAuth2 PKCE
+- Clean Architecture
+- SOLID principles
+- Ticket and action management
 
-- Keycloak authentication.
-- OAuth2 PKCE.
-- Clean Architecture.
-- SOLID principles.
-- Ticket and action management.
+**Technology:** React Native, Expo, TypeScript, Keycloak.
 
-`React Native` `Expo` `TypeScript` `Keycloak`
-
-[VIEW PROJECT →](https://github.com/evdk25-wq/ProjectC)
+[VIEW SOURCE CODE](https://github.com/evdk25-wq/ProjectC)
 
 ---
 
-## ◈ TECHNOLOGY STACK
+# 04. TECHNOLOGY & ENGINEERING
 
-| Area               | Technologies              |
-| :----------------- | :------------------------ |
-| Mobile development | React Native, Expo        |
-| Programming        | JavaScript, TypeScript    |
-| Authentication     | Keycloak, OAuth2          |
-| Backend & data     | Supabase, REST APIs       |
-| Architecture       | Clean Architecture, SOLID |
-| UI & animations    | React Native, Reanimated  |
-
----
-
-## ◈ DEVELOPMENT PHILOSOPHY
-
-I believe in building applications that solve practical problems while maintaining a strong focus on:
-
-- Clean and maintainable code.
-- Modular and scalable architecture.
-- Consistent user experiences.
-- Continuous technical improvement.
+| Area | Technologies |
+|---|---|
+| Frontend | React, React Native, TypeScript |
+| Mobile | Expo |
+| UI Development | Mantine UI, React Native |
+| Backend | Node.js, Express, REST APIs |
+| Authentication | Supabase Auth, Keycloak, OAuth2 |
+| Database | PostgreSQL, Supabase |
+| Architecture | Clean Architecture, SOLID |
+| Testing | Node.js Test Runner |
+| Tools | Git, GitHub, Vite |
 
 ---
 
-\<p align="center">
-&#x20; \<strong>EVKD25-WQ\</strong>
-&#x20; \<br/>
-&#x20; Mobile Application Development
-&#x20; \<br/>\<br/>
-&#x20; \<a href="[https://github.com/evdk25-wq](https://github.com/evdk25-wq)">GITHUB PROFILE ↗\</a>
-\</p>
+# 05. DEVELOPMENT PRINCIPLES
+
+My development approach focuses on:
+
+- **Maintainability:** Structured, reusable and readable code.
+- **Architecture:** Clear separation of concerns and modular design.
+- **Quality:** Testing, validation and secure development practices.
+- **User Experience:** Building intuitive and consistent interfaces.
+- **Problem Solving:** Turning practical business needs into software solutions.
+- **Continuous Learning:** Exploring technologies and improving engineering skills.
+
+---
+
+**EVKD25-WQ**
+
+[GitHub Profile](https://github.com/evdk25-wq)
+
+*Frontend & Mobile Application Development*
