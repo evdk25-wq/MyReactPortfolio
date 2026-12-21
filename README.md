@@ -98,11 +98,11 @@ Agent_IA/
 
 | Dashboard & KPIs | Healthcare Facilities Map |
 | :---: | :---: |
-| ![Dashboard KPIs](assets/agent-ia/dashboard-kpis.png) | ![Healthcare Facilities Map](assets/agent-ia/carte-etablissements.png) |
+| ![Dashboard KPIs](dashboard-kpis.png) | ![Healthcare Facilities Map](carte-etablissements.png) |
 
 | AI Email Prospecting | Shared Calendar |
 | :---: | :---: |
-| ![AI Email Prospecting](assets/agent-ia/prospection-email-ia.png) | ![Shared Calendar](assets/agent-ia/agenda-partage.png) |
+| ![AI Email Prospecting](prospection-email-ia.png) | ![Shared Calendar](agenda-partage.png) |
 
 ---
 
