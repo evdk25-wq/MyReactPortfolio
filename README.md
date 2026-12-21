@@ -92,7 +92,17 @@ Agent_IA/
     └── migrations/
 ```
 
-[EXPLORE AGENT_IA](https://github.com/CareOps1/Agent_IA)
+[EXPLORE AGENT_IA](https://github.com/CareOps1/Agent_IA) // private repository > I respect the privacy rules
+
+### Interface Preview
+
+| Dashboard & KPIs | Healthcare Facilities Map |
+| :---: | :---: |
+| ![Dashboard KPIs](assets/agent-ia/dashboard-kpis.png) | ![Healthcare Facilities Map](assets/agent-ia/carte-etablissements.png) |
+
+| AI Email Prospecting | Shared Calendar |
+| :---: | :---: |
+| ![AI Email Prospecting](assets/agent-ia/prospection-email-ia.png) | ![Shared Calendar](assets/agent-ia/agenda-partage.png) |
 
 ---
 
